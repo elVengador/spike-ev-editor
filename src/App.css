@@ -1,0 +1,19 @@
+.controls {
+  border: dashed 2px pink;
+}
+
+.editor {
+  border: dashed 2px royalblue;
+}
+
+.block {
+  color: green
+}
+
+.inline {
+  color: aqua;
+}
+
+.link {
+  color: pink
+}
