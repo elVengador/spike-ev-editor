@@ -219,13 +219,13 @@ function App() {
       <div className="editor">
         <Slate editor={editor} value={initialValue}>
           <div className="controls">
-            <button onClick={onWrapLink}>W</button>
-            <button onClick={onAddTitle}>H</button>
-            <button onClick={onAddH1}>H1</button>
-            <button onClick={onAddB}>B</button>
-            <button onClick={() => console.log(editor.children)}>Node</button>
+            <button onClick={onWrapLink}>WrapLink</button>
+            <button onClick={onAddTitle}>AddHeading</button>
+            <button onClick={onAddH1}>insert ii</button>
+            <button onClick={onAddB}>Inline</button>
+
           </div>
-          <Editable renderElement={props => <Element {...props} />} />
+          <Editable style={{ padding: "20px" }} renderElement={props => <Element {...props} />} />
         </Slate>
       </div >
     </div >

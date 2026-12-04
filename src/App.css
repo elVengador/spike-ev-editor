@@ -1,19 +1,23 @@
 .controls {
-  border: dashed 2px pink;
+  display: flex;
+  gap: 4px;
+  background: black;
+  padding: 20px;
 }
 
 .editor {
-  border: dashed 2px royalblue;
+  background: rgb(29, 29, 29);
+  color: rgb(202, 202, 202);
 }
 
 .block {
-  color: green
+  color: rgb(202, 202, 202);
 }
 
 .inline {
-  color: aqua;
+  color: rgb(238, 214, 3);
 }
 
 .link {
-  color: pink
+  color: rgb(26, 128, 245);
 }
